@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Product Gallery</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Tampolo Studio</div>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+            <span id="toggleIcon">☀️</span>
+            <span id="toggleText">Light Mode</span>
+        </button>
+    </header>
+
+    <main class="gallery-container">
+        <div class="product-card">
+            <div class="image-wrapper">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80" alt="Premium Headphones" class="product-image">
+            </div>
+            <div class="product-info">
+                <span class="product-category">Audio</span>
+                <h2 class="product-title">Acoustic Pro Headphones</h2>
+                <p class="product-description">Immerse yourself in pristine sound. Featuring hybrid active noise cancellation and a 45-hour battery life.</p>
+                <div class="product-footer">
+                    <span class="product-price">$299</span>
+                    <button class="action-btn">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="image-wrapper">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" alt="Minimalist Watch" class="product-image">
+            </div>
+            <div class="product-info">
+                <span class="product-category">Wearables</span>
+                <h2 class="product-title">Chronos Minimal Watch</h2>
+                <p class="product-description">A marriage of Swiss precision engineering and timeless minimalist architecture. Built for the modern professional.</p>
+                <div class="product-footer">
+                    <span class="product-price">$185</span>
+                    <button class="action-btn">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="image-wrapper">
+                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=600&q=80" alt="Mechanical Keyboard" class="product-image">
+            </div>
+            <div class="product-info">
+                <span class="product-category">Workspace</span>
+                <h2 class="product-title">Tactile Mechanical Keyboard</h2>
+                <p class="product-description">Elevate your typing experience. Features hot-swappable switches, premium PBT keycaps, and a sleek aluminum chassis.</p>
+                <div class="product-footer">
+                    <span class="product-price">$140</span>
+                    <button class="action-btn">Buy Now</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
